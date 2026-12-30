@@ -1,0 +1,19 @@
+# Secrets, keys, and local SSH configs (NEVER commit)
+*.pem
+*.key
+*.ppk
+*.ssh
+*known_hosts*
+id_rsa*
+id_ed25519*
+auth.json
+.env
+.env.*
+config.local.*
+
+# Logs, caches, and OS noise
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
